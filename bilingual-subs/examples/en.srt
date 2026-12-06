@@ -1,0 +1,15 @@
+1
+00:00:01,200 --> 00:00:03,400
+Hello everyone, welcome to my channel
+
+2
+00:00:03,900 --> 00:00:06,600
+Today we are talking about open source projects
+
+3
+00:00:07,100 --> 00:00:09,400
+Coding is not as hard as it looks
+
+4
+00:00:10,100 --> 00:00:12,400
+See you in the next episode
